@@ -208,7 +208,7 @@ This project is for educational and personal use.
 
 ## 👨‍💻 Author
 
-**Govind D**
+**UMA SANKAR D**
 Full Stack Developer | AI Enthusiast
 
 ---
